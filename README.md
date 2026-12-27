@@ -1,7 +1,5 @@
 # Hi, I’m Akshay Kumar Mandal 👋
 
-**Seeking a part-time internship in London in software development or data analysis.**
-
 I’m a final-year BSc Computer Science student at the **University of Roehampton**, expecting to graduate in **April 2027**. I work with Python to analyse data and I’m designing navigation tools that help people plan journeys in English and Nepali.
 
 **Tools** · Python · pandas · NumPy · Matplotlib · Jupyter Notebook · Microsoft Excel
